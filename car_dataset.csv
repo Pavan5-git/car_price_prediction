@@ -1,0 +1,11 @@
+car_name,company,year,engine_size,mileage,fuel_type,transmission,horsepower,price
+Swift,Maruti,2018,1.2,22,Petrol,Manual,82,550000
+City,Honda,2019,1.5,18,Petrol,Manual,119,950000
+Creta,Hyundai,2020,1.6,16,Diesel,Automatic,126,1450000
+Baleno,Maruti,2017,1.2,21,Petrol,Manual,83,600000
+Verna,Hyundai,2019,1.5,17,Diesel,Manual,113,1100000
+Seltos,Kia,2021,1.5,16,Petrol,Automatic,138,1600000
+Innova,Toyota,2018,2.4,13,Diesel,Manual,148,2100000
+Polo,Volkswagen,2017,1.0,19,Petrol,Manual,75,650000
+XUV500,Mahindra,2020,2.2,14,Diesel,Manual,155,1800000
+Venue,Hyundai,2021,1.0,18,Petrol,Automatic,118,900000
